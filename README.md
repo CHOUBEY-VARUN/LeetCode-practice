@@ -83,9 +83,9 @@ Most solutions follow this structure:
 | Metric | Count | Meaning |
 | --- | ---: | --- |
 | **LeetCode profile** | **183** | Total solved problems on [my LeetCode profile](https://leetcode.com/u/VarunCode21/). |
-| **Documented solutions** | **230** | Problems with a committed Java solution in this repository. |
+| **Documented solutions** | **231** | Problems with a committed Java solution in this repository. |
 
-*Last updated: 2026-12-02 12:01 UTC*
+*Last updated: 2026-12-03 13:28 UTC*
 
 [View all documented solutions](https://github.com/CHOUBEY-VARUN/LeetCode-practice)
 
