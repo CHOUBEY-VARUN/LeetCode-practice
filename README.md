@@ -317,6 +317,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0141-linked-list-cycle](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0141-linked-list-cycle/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0295-find-median-from-data-stream/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -347,6 +348,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [2409-count-days-spent-together](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2409-count-days-spent-together/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
