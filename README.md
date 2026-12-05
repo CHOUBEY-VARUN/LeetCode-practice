@@ -184,6 +184,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0169-majority-element](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0169-majority-element/) | Easy |
 | [0198-house-robber](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0200-number-of-islands/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0213-house-robber-ii](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0213-house-robber-ii/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -361,6 +362,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0268-missing-number](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -481,6 +483,7 @@ For full-stack and software engineering projects, please also check my main proj
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0076-minimum-window-substring/) | Hard |
+| [0209-minimum-size-subarray-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0239-sliding-window-maximum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0643-maximum-average-subarray-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Heap (Priority Queue)
@@ -575,6 +578,7 @@ For full-stack and software engineering projects, please also check my main proj
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0525-contiguous-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0560-subarray-sum-equals-k/) | Medium |
