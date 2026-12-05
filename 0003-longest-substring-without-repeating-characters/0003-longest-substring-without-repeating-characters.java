@@ -3,7 +3,6 @@ class Solution {
         Set<Character> set = new HashSet<>();
         int l = 0; 
         int len = 0;
-        int start = 0;
 
         for(int r = 0; r<s.length(); r++){
             char c = s.charAt(r);
@@ -12,10 +11,7 @@ class Solution {
                 l++;
             }
             set.add(c);
-            if((r-l+1) > len){
-                start = l;
-                len = r-l+1;
-            }
+            len = Math.max(len,r-l+1);
         }
         return len;
     }
