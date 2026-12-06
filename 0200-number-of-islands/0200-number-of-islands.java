@@ -5,7 +5,7 @@ class Solution {
 
         for(int i = 0; i<grid.length; i++){
             for(int j = 0; j<grid[0].length; j++){
-                if(grid[i][j] == '1' & !visited[i][j]){
+                if(grid[i][j] == '1' && !visited[i][j]){
                     visit(grid,visited,i,j);
                     islands++;
                 }
