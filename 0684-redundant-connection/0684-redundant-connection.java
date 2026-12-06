@@ -25,9 +25,7 @@ class Solution {
 
         visited[source] = true;
         for (int neighbour : graph.get(source)) {
-            if(!visited[neighbour]){
-                if(hasPath(neighbour,target,graph,visited)){return true;}
-            }
+            if(!visited[neighbour] && hasPath(neighbour,target,graph,visited)){return true;}
         }
 
         return false;
