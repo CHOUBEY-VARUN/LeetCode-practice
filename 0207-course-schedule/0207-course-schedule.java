@@ -1,52 +1,25 @@
-
 class Solution {
     public boolean canFinish(int numCourses, int[][] prerequisites) {
         List<List<Integer>> graph = new ArrayList<>();
-
-        for (int i = 0; i < numCourses; i++) {
-            graph.add(new ArrayList<>());
+        for(int i = 0;i<numCourses; i++){graph.add(new ArrayList<>());}
+        for(int[] edge : prerequisites){graph.get(edge[0]).add(edge[1]);}
+        for(int i = 0; i<numCourses; i++){
+            if(hasCycle(graph,i,new int[numCourses]))return false;
         }
-
-        for (int[] edge : prerequisites) {
-            int u = edge[0];
-            int v = edge[1];
-
-            graph.get(u).add(v);
-        }
-
-        int[] state = new int[numCourses];
-
-        for (int i = 0; i < numCourses; i++) {
-            if (!result(graph, i, state)) {
-                return false;
-            }
-        }
-
         return true;
     }
 
-    public boolean result(List<List<Integer>> graph,
-                          int src, int[] state) {
+    public boolean hasCycle(List<List<Integer>> graph, int curr,int[] state){
+        if(state[curr] == 1)return true;
+        if(state[curr] == 2)return false;
 
-        // Cycle detected
-        if (state[src] == 1) return false;
+        state[curr] = 1;
 
-        // Already verified
-        if (state[src] == 2) return true;
-
-        // Start checking course
-        state[src] = 1;
-
-        // Check all prerequisites
-        for (int neighbour : graph.get(src)) {
-            if (!result(graph, neighbour, state)) {
-                return false;
-            }
+        for(int neighbour : graph.get(curr)){
+            if(hasCycle(graph,neighbour,state))return true;
+            state[neighbour] = 2;
         }
 
-        // Course successfully verified
-        state[src] = 2;
-
-        return true;
+        return false;
     }
 }
