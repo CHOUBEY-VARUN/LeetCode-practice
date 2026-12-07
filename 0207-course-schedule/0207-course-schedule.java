@@ -1,43 +1,52 @@
+
 class Solution {
     public boolean canFinish(int numCourses, int[][] prerequisites) {
-        ArrayList<ArrayList<Integer>> graph = new ArrayList<>();
-        for(int i = 0; i<numCourses; i++){graph.add(new ArrayList<>());}
+        List<List<Integer>> graph = new ArrayList<>();
 
-        for(int edge[] : prerequisites){
+        for (int i = 0; i < numCourses; i++) {
+            graph.add(new ArrayList<>());
+        }
+
+        for (int[] edge : prerequisites) {
             int u = edge[0];
             int v = edge[1];
 
             graph.get(u).add(v);
         }
 
-        boolean[] visited = new boolean[numCourses]; 
-        boolean[] path = new boolean[numCourses]; 
+        int[] state = new int[numCourses];
 
-        for(int i = 0; i<numCourses; i++){
-            if(!visited[i]){
-                if(hasCycle(graph,i,visited,path)){
-                    return false;
-                }
+        for (int i = 0; i < numCourses; i++) {
+            if (!result(graph, i, state)) {
+                return false;
             }
         }
+
         return true;
     }
 
-    public boolean hasCycle(ArrayList<ArrayList<Integer>> graph,int curr, boolean[] visited, boolean[] path) {
-        visited[curr] = true;
-        path[curr] = true;
+    public boolean result(List<List<Integer>> graph,
+                          int src, int[] state) {
 
-        for(int neighbor : graph.get(curr)){
-            if(!visited[neighbor]){
-                if(hasCycle(graph,neighbor,visited,path)){
-                    return true;
-                }
-            }else if(path[neighbor]){
-                return true;
+        // Cycle detected
+        if (state[src] == 1) return false;
+
+        // Already verified
+        if (state[src] == 2) return true;
+
+        // Start checking course
+        state[src] = 1;
+
+        // Check all prerequisites
+        for (int neighbour : graph.get(src)) {
+            if (!result(graph, neighbour, state)) {
+                return false;
             }
         }
 
-        path[curr] = false;
-        return false;
+        // Course successfully verified
+        state[src] = 2;
+
+        return true;
     }
 }
