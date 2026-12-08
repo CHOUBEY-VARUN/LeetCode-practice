@@ -2,10 +2,12 @@ class Solution {
     public List<Integer> eventualSafeNodes(int[][] graph) {
         List<Integer> result = new ArrayList<>();
         Set<Integer> terminal = new HashSet<>();
+        int[] state = new int[graph.length];
+        
         for(int i = 0; i<graph.length; i++){if(graph[i].length == 0){terminal.add(i);}}
 
         for(int i = 0; i<graph.length; i++){
-            if(dfs(i,graph,terminal,new int[graph.length])){result.add(i);}
+            if(dfs(i,graph,terminal,state)){result.add(i);}
         }
 
         return result;
