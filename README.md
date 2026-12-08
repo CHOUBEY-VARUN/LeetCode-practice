@@ -125,6 +125,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0547-number-of-provinces](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0547-number-of-provinces/) | Medium |
 | [0572-subtree-of-another-tree](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0684-redundant-connection](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0684-redundant-connection/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
@@ -141,6 +142,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0417-pacific-atlantic-water-flow](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0547-number-of-provinces](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0684-redundant-connection/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -156,6 +158,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0207-course-schedule](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0684-redundant-connection/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Array
@@ -253,6 +256,7 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0207-course-schedule/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -609,4 +613,12 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0207-course-schedule/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
