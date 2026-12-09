@@ -82,10 +82,10 @@ Most solutions follow this structure:
 
 | Metric | Count | Meaning |
 | --- | ---: | --- |
-| **LeetCode profile** | **187** | Total solved problems on [my LeetCode profile](https://leetcode.com/u/VarunCode21/). |
-| **Documented solutions** | **235** | Problems with a committed Java solution in this repository. |
+| **LeetCode profile** | **188** | Total solved problems on [my LeetCode profile](https://leetcode.com/u/VarunCode21/). |
+| **Documented solutions** | **236** | Problems with a committed Java solution in this repository. |
 
-*Last updated: 2026-12-08 04:42 UTC*
+*Last updated: 2026-12-09 05:14 UTC*
 
 [View all documented solutions](https://github.com/CHOUBEY-VARUN/LeetCode-practice)
 
