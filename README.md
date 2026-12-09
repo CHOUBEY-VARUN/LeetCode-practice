@@ -164,6 +164,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -213,6 +214,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -241,6 +243,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3483-unique-3-digit-even-numbers](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
@@ -261,6 +264,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0207-course-schedule](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0210-course-schedule-ii/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -357,6 +361,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [1143-longest-common-subsequence](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2409-count-days-spent-together](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2409-count-days-spent-together/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
@@ -617,6 +622,7 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0207-course-schedule/) | Medium |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Kosaraju's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
