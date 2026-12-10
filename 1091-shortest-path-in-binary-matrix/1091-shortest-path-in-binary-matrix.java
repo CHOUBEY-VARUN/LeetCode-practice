@@ -4,41 +4,29 @@ class Solution {
         if (grid[0][0] != 0 || grid[n - 1][n - 1] != 0)
             return -1;
 
-        int dist = 1;
         Queue<int[]> q = new ArrayDeque<>();
 
-        q.offer(new int[] { 0, 0 });
+        q.offer(new int[] { 0, 0, 1 });
         grid[0][0] = 1;
 
         while (!q.isEmpty()) {
-            int size = q.size();
-            while (size > 0) {
-                int[] cell = q.poll();
+            int[] cell = q.poll();
+            int r = cell[0];
+            int c = cell[1];
+            int dist = cell[2];
 
-                int row = cell[0];
-                int col = cell[1];
+            if((r == n-1)&&(c==n-1))return dist;
 
-                if (row == n - 1 && col == n - 1)
-                    return dist;
-                for (int dr = -1; dr <= 1; dr++) {
-                    for (int dc = -1; dc <= 1; dc++) {
-                        if (dr == 0 && dc == 0)
-                            continue;
+            for(int dr = -1; dr <= 1; dr++){
+                for(int dc = -1; dc <= 1; dc++){
+                    int nr = r + dr;
+                    int nc = c + dc;
 
-                        int nr = row + dr;
-                        int nc = col + dc;
-
-                        if ((nr < 0) || (nc < 0) || (nr >= n) || (nc >= n) || (grid[nr][nc] != 0)) {
-                            continue;
-                        }
-
-                        grid[nr][nc] = 1;
-                        q.offer(new int[] { nr, nc });
-                    }
+                    if((nr<0)||(nr>=n)||(nc<0)||(nc>=n)||(grid[nr][nc]!=0))continue;
+                    q.offer(new int[]{nr,nc,dist+1});
+                    grid[nr][nc] = 1;
                 }
-                size--;
             }
-            dist++;
         }
         return -1;
     }
