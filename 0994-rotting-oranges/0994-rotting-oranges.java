@@ -15,6 +15,7 @@ class Solution {
             }
         }
 
+        int[][] directions ={{-1,0},{0,-1},{1,0},{0,1}};
         int result = 0;
         
         while(!q.isEmpty()){
@@ -23,11 +24,10 @@ class Solution {
             int c = cell[1];
             int time = cell[2];
 
-            int[][] directions ={{-1,0},{0,-1},{1,0},{0,1}};
             for(int[] dir : directions){
                 int nr = r + dir[0];
                 int nc = c + dir[1];
-                if((nr<0)||(nc<0)||(nr>=rows)||(nc>=cols)||(grid[nr][nc]==0)||(grid[nr][nc]==2)){continue;}
+                if((nr<0)||(nc<0)||(nr>=rows)||(nc>=cols)||(grid[nr][nc]!=1)){continue;}
 
                 grid[nr][nc] = 2;
                 q.addLast(new int[]{nr,nc,time+1});
