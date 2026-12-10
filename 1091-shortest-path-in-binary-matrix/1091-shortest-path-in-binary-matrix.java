@@ -6,10 +6,9 @@ class Solution {
 
         int dist = 1;
         Queue<int[]> q = new ArrayDeque<>();
-        boolean[][] visited = new boolean[n][n];
 
         q.offer(new int[] { 0, 0 });
-        visited[0][0] = true;
+        grid[0][0] = 1;
 
         while (!q.isEmpty()) {
             int size = q.size();
@@ -29,12 +28,11 @@ class Solution {
                         int nr = row + dr;
                         int nc = col + dc;
 
-                        if ((nr < 0) || (nc < 0) || (nr >= n) || (nc >= n) || (grid[nr][nc] != 0)
-                                || (visited[nr][nc])) {
+                        if ((nr < 0) || (nc < 0) || (nr >= n) || (nc >= n) || (grid[nr][nc] != 0)) {
                             continue;
                         }
 
-                        visited[nr][nc] = true;
+                        grid[nr][nc] = 1;
                         q.offer(new int[] { nr, nc });
                     }
                 }
