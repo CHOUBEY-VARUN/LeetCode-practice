@@ -32,7 +32,7 @@ class Solution {
                 grid[nr][nc] = 2;
                 q.addLast(new int[]{nr,nc,time+1});
                 fresh--;
-                result = Math.max(result,time+1);
+                result = time+1;
             }
         }
         
