@@ -145,6 +145,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0547-number-of-provinces](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0684-redundant-connection/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
+| [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Union-Find
@@ -213,6 +214,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0643-maximum-average-subarray-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -260,6 +262,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0079-word-search](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0079-word-search/) | Medium |
 | [0200-number-of-islands](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0200-number-of-islands/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
+| [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
