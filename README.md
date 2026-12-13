@@ -144,6 +144,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0417-pacific-atlantic-water-flow](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0547-number-of-provinces](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0684-redundant-connection/) | Medium |
+| [0752-open-the-lock](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0752-open-the-lock/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
@@ -212,6 +213,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0560-subarray-sum-equals-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [0752-open-the-lock](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0752-open-the-lock/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
@@ -244,6 +246,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0347-top-k-frequent-elements](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0525-contiguous-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [0752-open-the-lock](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0752-open-the-lock/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
@@ -360,6 +363,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0242-valid-anagram](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0242-valid-anagram/) | Easy |
 | [0412-fizz-buzz](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0412-fizz-buzz/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0752-open-the-lock](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0752-open-the-lock/) | Medium |
 | [0856-score-of-parentheses](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
@@ -637,4 +641,8 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Bidirectional Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0752-open-the-lock](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0752-open-the-lock/) | Medium |
 <!---LeetCode Topics End-->
