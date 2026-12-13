@@ -4,29 +4,25 @@ class Solution {
         Set<String> dict = new HashSet<>();
         for(String word : wordList){dict.add(word);}
         
-        Set<String> visited = new HashSet<>();
         int result = 1;
         Deque<String> q = new ArrayDeque<>();
         q.offerFirst(beginWord);
-        visited.add(beginWord);
-        String curr = beginWord;
 
         while(!q.isEmpty()){
             int size = q.size();
             while(size > 0){
-                curr = q.pollFirst();
+                String curr = q.pollFirst();
                 if(curr.equals(endWord))return result;
                 List<String> neighbours = options(curr,dict);
                 for(String word : neighbours){
-                    if(visited.contains(word))continue;
                     q.offerLast(word);
-                    visited.add(word);
+                    dict.remove(word);
                     }
                     size--;
             }
             result++;
         }
-        return curr.equals(endWord)?result:0;
+        return 0;
     }
 
     public List<String> options(String word, Set<String> dict){
