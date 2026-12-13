@@ -7,6 +7,7 @@ class Solution {
         int result = 1;
         Deque<String> q = new ArrayDeque<>();
         q.offerFirst(beginWord);
+        dict.remove(beginWord);
 
         while(!q.isEmpty()){
             int size = q.size();
