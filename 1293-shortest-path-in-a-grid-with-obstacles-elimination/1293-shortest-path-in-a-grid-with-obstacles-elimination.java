@@ -2,14 +2,12 @@ class Solution {
     public int shortestPath(int[][] grid, int k) {
         int m = grid.length;
         int n = grid[0].length;
-        int[] target = { m - 1, n - 1 };
         boolean[][][] visited = new boolean[m][n][k + 1];
         Deque<int[]> q = new ArrayDeque<>();
         q.offerLast(new int[] { 0, 0, 0, 0 });
         visited[0][0][0] = true;
 
         while (!q.isEmpty()) {
-            int size = q.size();
                 int[] curr = q.pollFirst();
                 int i = curr[0];
                 int j = curr[1];
