@@ -57,20 +57,18 @@ def fetch_leetcode_total():
         with urlopen(request, timeout=30) as response:
             data = json.loads(response.read().decode("utf-8"))
 
-        user = data.get("data", {}).get("matchedUser")
+        if data.get("errors"):
+            raise RuntimeError("LeetCode returned GraphQL errors.")
+        counts = data["data"]["matchedUser"]["submitStats"]["acSubmissionNum"]
+        if not isinstance(counts, list):
+            raise ValueError("Expected a list of submission counts.")
+        totals = [row["count"] for row in counts if row["difficulty"] == "All"]
+        if len(totals) != 1 or type(totals[0]) is not int or totals[0] < 0:
+            raise ValueError("Expected one nonnegative integer total.")
+        return totals[0]
 
-        if not user:
-            raise RuntimeError("LeetCode profile was not found.")
-
-        counts = user["submitStats"]["acSubmissionNum"]
-
-        for item in counts:
-            if item["difficulty"] == "All":
-                return item["count"]
-
-        raise RuntimeError("Total solved count was missing.")
-
-    except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as error:
+    except (HTTPError, URLError, TimeoutError, ValueError, AttributeError,
+            KeyError, TypeError) as error:
         raise RuntimeError(
             f"Could not fetch LeetCode progress: {error}"
         ) from error
@@ -89,9 +87,7 @@ def count_documented_solutions():
         if not re.match(r"^\d{1,5}-.+", folder.name):
             continue
 
-        java_files = list(folder.glob("*.java"))
-
-        if java_files:
+        if any(path.is_file() for path in folder.glob("*.java")):
             count += 1
 
     return count
@@ -100,7 +96,7 @@ def count_documented_solutions():
 def update_readme(leetcode_total, documented_total):
     """Replace only the progress section in README.md."""
 
-    readme = README.read_text(encoding="utf-8")
+    readme = README.read_bytes().decode("utf-8")
 
     if readme.count(START_MARKER) != 1:
         raise RuntimeError("Start marker missing or duplicated.")
@@ -108,11 +104,16 @@ def update_readme(leetcode_total, documented_total):
     if readme.count(END_MARKER) != 1:
         raise RuntimeError("End marker missing or duplicated.")
 
-    updated_at = datetime.now(timezone.utc).strftime(
-        "%Y-%m-%d %H:%M UTC"
-    )
+    start = readme.index(START_MARKER)
+    end = readme.index(END_MARKER)
+    if end < start:
+        raise RuntimeError("Progress markers are out of order.")
+    end += len(END_MARKER)
+    current = readme[start:end]
+    timestamp = re.search(r"^\*Last updated: (\d{4}-\d\d-\d\d \d\d:\d\d UTC)\*\r?$",
+                          current, re.MULTILINE)
 
-    new_section = f"""<!-- LEETCODE_PROGRESS_START -->
+    template = f"""{START_MARKER}
 ## LeetCode Progress
 
 | Metric | Count | Meaning |
@@ -120,27 +121,20 @@ def update_readme(leetcode_total, documented_total):
 | **LeetCode profile** | **{leetcode_total}** | Total solved problems on [my LeetCode profile](https://leetcode.com/u/{LEETCODE_USERNAME}/). |
 | **Documented solutions** | **{documented_total}** | Problems with a committed Java solution in this repository. |
 
-*Last updated: {updated_at}*
+*Last updated: {{updated_at}}*
 
 [View all documented solutions](https://github.com/CHOUBEY-VARUN/LeetCode-practice)
 
-<!-- LEETCODE_PROGRESS_END -->"""
+{END_MARKER}"""
+    if "\r\n" in current:
+        template = template.replace("\n", "\r\n")
+    if timestamp and template.format(updated_at=timestamp[1]) == current:
+        return False
 
-    pattern = (
-        re.escape(START_MARKER)
-        + r".*?"
-        + re.escape(END_MARKER)
-    )
-
-    updated_readme = re.sub(
-        pattern,
-        lambda _: new_section,
-        readme,
-        count=1,
-        flags=re.DOTALL
-    )
-
-    README.write_text(updated_readme, encoding="utf-8")
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    section = template.format(updated_at=now)
+    README.write_bytes((readme[:start] + section + readme[end:]).encode("utf-8"))
+    return True
 
 
 def main():
@@ -155,9 +149,8 @@ def main():
     print(f"LeetCode profile: {leetcode_total}")
     print(f"Documented solutions: {documented_total}")
 
-    update_readme(leetcode_total, documented_total)
-
-    print("README.md updated successfully!")
+    changed = update_readme(leetcode_total, documented_total)
+    print("README.md updated." if changed else "Progress already current.")
 
 
 if __name__ == "__main__":

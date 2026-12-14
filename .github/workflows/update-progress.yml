@@ -12,27 +12,29 @@ permissions:
 
 jobs:
   update-progress:
+    if: github.ref == 'refs/heads/main'
+    concurrency:
+      group: leetcode-progress-main
+      cancel-in-progress: false
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: "3.x"
+          python-version: "3.12"
 
-      - name: Update progress counter
-        run: python scripts/update_progress.py
+      - name: Run progress tracker tests
+        run: python -B -m unittest discover -s tests -v
 
-      - name: Commit updated README
+      - name: Publish progress from latest main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          if ! git diff --quiet README.md; then
-            git add README.md
-            git commit -m "Update LeetCode progress counter"
-            git push
-          fi
+          bash scripts/publish_progress.sh
