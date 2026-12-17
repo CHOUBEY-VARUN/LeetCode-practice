@@ -171,6 +171,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0743-network-delay-time](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0743-network-delay-time/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
+| [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 ## Array
@@ -225,6 +226,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
+| [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -530,6 +532,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0295-find-median-from-data-stream](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0743-network-delay-time](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -660,8 +663,10 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 ## Dijkstra's Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0743-network-delay-time](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0743-network-delay-time/) | Medium |
+| [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 <!---LeetCode Topics End-->
