@@ -19,7 +19,8 @@ class Solution {
             double cost = entry[1];
             if (cost < prob[curr])
                 continue;
-
+            if(curr == end_node)return cost;
+            
             for (double[] edge : graph.get(curr)) {
                 int neighbour = (int)edge[0];
                 double newCost = cost * edge[1];
