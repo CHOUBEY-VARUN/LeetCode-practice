@@ -6,6 +6,7 @@ class Solution {
         for (int[] row : effort) {
             Arrays.fill(row, Integer.MAX_VALUE);
         }
+        effort[0][0] = 0;
 
         PriorityQueue<int[]> pq = new PriorityQueue<>((a, b) -> Integer.compare(a[2], b[2]));
         pq.offer(new int[] { 0, 0, 0 });
@@ -16,6 +17,7 @@ class Solution {
             int c = entry[1];
             int cost = entry[2];
             if(r == rows-1 && c == cols-1)return cost;
+            if (cost > effort[r][c]) continue;
 
             List<int[]> neighbours = getNeighbours(r, c, rows, cols);
             for (int[] neighbour : neighbours) {
