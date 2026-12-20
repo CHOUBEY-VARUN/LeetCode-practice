@@ -163,6 +163,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0200-number-of-islands](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0547-number-of-provinces/) | Medium |
 | [0684-redundant-connection](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0684-redundant-connection/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
@@ -178,6 +179,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0802-find-eventual-safe-states](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
@@ -234,6 +236,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
@@ -688,4 +691,20 @@ For full-stack and software engineering projects, please also check my main proj
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
