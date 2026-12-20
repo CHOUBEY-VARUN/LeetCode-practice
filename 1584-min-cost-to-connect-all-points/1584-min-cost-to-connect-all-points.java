@@ -4,7 +4,7 @@ class Solution {
         PriorityQueue<int[]> q = new PriorityQueue<>(Comparator.comparingInt(a -> a[3]));
         q.offer(new int[] { 0, points[0][0], points[0][1], 0 });
         int totalCost = 0;
-        int totalConnected = 1;
+        int totalConnected = 0;
 
         while (!q.isEmpty()) {
             int[] point = q.poll();
@@ -12,6 +12,8 @@ class Solution {
                 continue;
             visited[point[0]] = true;
             totalCost += point[3];
+            totalConnected++;
+            if(totalConnected == points.length)return totalCost;
             int xi = point[1];
             int yi = point[2];
 
@@ -24,6 +26,6 @@ class Solution {
                 q.offer(new int[] { i, xj, yj, cost });
             }
         }
-        return totalCost;
+        return -1;
     }
 }
