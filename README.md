@@ -230,6 +230,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0643-maximum-average-subarray-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0752-open-the-lock](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0752-open-the-lock/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
@@ -310,6 +311,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0509-fibonacci-number](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0836-rectangle-overlap](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0836-rectangle-overlap/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [2409-count-days-spent-together](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2409-count-days-spent-together/) | Easy |
 | [3360-stone-removal-game](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3360-stone-removal-game/) | Easy |
@@ -437,6 +439,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0191-number-of-1-bits](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0191-number-of-1-bits/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -478,6 +481,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0347-top-k-frequent-elements](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
@@ -549,6 +553,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0347-top-k-frequent-elements](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0743-network-delay-time](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Monotonic Queue
@@ -633,6 +638,7 @@ For full-stack and software engineering projects, please also check my main proj
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -650,6 +656,7 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0836-rectangle-overlap](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0836-rectangle-overlap/) | Easy |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -707,4 +714,8 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## K-D Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 <!---LeetCode Topics End-->
