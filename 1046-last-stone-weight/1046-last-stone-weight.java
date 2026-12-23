@@ -6,10 +6,8 @@ class Solution {
         while(pq.size()>1){
             int i = pq.poll();
             int j = pq.poll();
-            if(i == j){
-                continue;
-            }else{
-                pq.offer(Math.abs(i-j));
+            if(i != j){
+                pq.offer(i-j);
             }
         }
 
