@@ -234,6 +234,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
+| [1046-last-stone-weight](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1046-last-stone-weight/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
@@ -554,6 +555,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0743-network-delay-time](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1046-last-stone-weight](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1046-last-stone-weight/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
 ## Monotonic Queue
