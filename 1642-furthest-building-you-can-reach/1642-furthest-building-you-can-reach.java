@@ -1,14 +1,12 @@
 class Solution {
     public int furthestBuilding(int[] heights, int bricks, int ladders) {
         PriorityQueue<Integer> minHeap = new PriorityQueue<>();
-        int prev = heights[0];
         for (int i = 1; i < heights.length; i++) {
-            int curr = heights[i];
-            if (prev >= curr) {
-                prev = curr;
+            if (heights[i-1] >= heights[i]) {
+                heights[i-1] = heights[i];
                 continue;
             }
-            int climb = curr - prev;
+            int climb = heights[i]-heights[i-1];
             minHeap.offer(climb);
             if (minHeap.size() > ladders) {
                 int remove = minHeap.poll();
@@ -16,7 +14,6 @@ class Solution {
             }
             if (bricks < 0)
                 return i - 1;
-            prev = curr;
         }
         return heights.length - 1;
     }
