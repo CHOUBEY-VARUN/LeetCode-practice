@@ -240,6 +240,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1642-furthest-building-you-can-reach](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -449,6 +450,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0435-non-overlapping-intervals](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1642-furthest-building-you-can-reach](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -558,6 +560,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [1046-last-stone-weight](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1046-last-stone-weight/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
+| [1642-furthest-building-you-can-reach](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
