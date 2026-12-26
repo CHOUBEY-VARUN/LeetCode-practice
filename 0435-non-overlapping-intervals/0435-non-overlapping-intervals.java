@@ -1,18 +1,17 @@
 class Solution {
     public int eraseOverlapIntervals(int[][] intervals) {
-        Arrays.sort(intervals,(a,b)-> a[0]-b[0]);
-        int result = 0;
-        int[] current = intervals[0];
+        int accepted = 0;
+        Arrays.sort(intervals,(a,b)->Integer.compare(a[1],b[1]));
+        int last = Integer.MIN_VALUE;
 
-        for(int i = 1; i<intervals.length; i++){
-            if(intervals[i][0] < current[1]){
-                result++;
-                current = intervals[i][1] <= current[1]? intervals[i] : current;
-            }else{
-                current = intervals[i];
-            }
+        for(int i = 0; i<intervals.length; i++){
+            int start = intervals[i][0];
+            int end = intervals[i][1];
+            if(last > start)continue;
+
+            accepted++;
+            last = end;
         }
-
-        return result;
+        return intervals.length - accepted;
     }
 }
