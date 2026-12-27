@@ -234,6 +234,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0994-rotting-oranges](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0994-rotting-oranges/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
+| [1029-two-city-scheduling](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1029-two-city-scheduling/) | Medium |
 | [1046-last-stone-weight](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1046-last-stone-weight/) | Easy |
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
@@ -451,6 +452,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0435-non-overlapping-intervals](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1029-two-city-scheduling](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1029-two-city-scheduling/) | Medium |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
 | [1642-furthest-building-you-can-reach](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1642-furthest-building-you-can-reach/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -487,6 +489,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0435-non-overlapping-intervals](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1029-two-city-scheduling](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1029-two-city-scheduling/) | Medium |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -727,4 +730,12 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Hungarian Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1029-two-city-scheduling](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1029-two-city-scheduling/) | Medium |
+## Successive Shortest Path Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1029-two-city-scheduling](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1029-two-city-scheduling/) | Medium |
 <!---LeetCode Topics End-->
