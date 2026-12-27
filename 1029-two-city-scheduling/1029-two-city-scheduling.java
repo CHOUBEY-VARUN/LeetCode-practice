@@ -1,19 +1,12 @@
 class Solution {
     public int twoCitySchedCost(int[][] costs) {
-        PriorityQueue<int[]> q = new PriorityQueue<>((a, b) -> a[0] - b[0]);
-        for (int i = 0; i < costs.length; i++) {
-            int[] cost = costs[i];
-            int diff = cost[0] - cost[1];
-            q.offer(new int[] { diff, i });
-        }
-
+        Arrays.sort(costs, (a, b) -> Integer.compare(a[0] - a[1], b[0] - b[1]));
         int result = 0;
-        for (int i = 1; i <= costs.length; i++) {
-            int[] cost = q.poll();
-            if (i <= costs.length / 2) {
-                result += costs[cost[1]][0];
-            } else {
-                result += costs[cost[1]][1];
+        for(int i = 0; i<costs.length; i++){
+            if(i < costs.length/2){
+                result += costs[i][0];
+            }else{
+                result += costs[i][1];
             }
         }
         return result;
