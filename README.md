@@ -242,6 +242,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [1091-shortest-path-in-binary-matrix](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1631-path-with-minimum-effort](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1631-path-with-minimum-effort/) | Medium |
@@ -279,6 +280,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0997-find-the-town-judge](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0997-find-the-town-judge/) | Easy |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2115-find-all-possible-recipes-from-given-supplies/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
@@ -499,6 +501,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1029-two-city-scheduling](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1029-two-city-scheduling/) | Medium |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
@@ -747,4 +750,8 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1029-two-city-scheduling](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1029-two-city-scheduling/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 <!---LeetCode Topics End-->
