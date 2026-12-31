@@ -232,6 +232,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0643-maximum-average-subarray-i](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0645-set-mismatch](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0645-set-mismatch/) | Easy |
 | [0752-open-the-lock](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0752-open-the-lock/) | Medium |
+| [0907-sum-of-subarray-minimums](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0953-verifying-an-alien-dictionary](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0953-verifying-an-alien-dictionary/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
@@ -352,6 +353,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0509-fibonacci-number](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0509-fibonacci-number/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [0907-sum-of-subarray-minimums](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1976-number-of-ways-to-arrive-at-destination/) | Medium |
 ## Memoization
@@ -545,6 +547,7 @@ For full-stack and software engineering projects, please also check my main proj
 | [0042-trapping-rain-water](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0042-trapping-rain-water/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0856-score-of-parentheses/) | Medium |
+| [0907-sum-of-subarray-minimums](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
@@ -553,6 +556,7 @@ For full-stack and software engineering projects, please also check my main proj
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0042-trapping-rain-water/) | Hard |
+| [0907-sum-of-subarray-minimums](https://github.com/CHOUBEY-VARUN/LeetCode-Grind/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
